@@ -1,0 +1,25 @@
+{
+  "name": "landing-gymshark-electron",
+  "version": "1.0.0",
+  "description": "Una landing page convertida app de escritorio con electron",
+  "author": "Anteneh Rocha",
+  "main": "despliegue.js",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.gymshark.landing",
+    "win": {
+      "target": "portable"
+    }
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  }
+}

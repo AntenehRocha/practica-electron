@@ -1,0 +1,457 @@
+body {
+  background-color: white;
+  margin: 0;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.header-flex {
+  display: flex;
+  position: fixed;
+  z-index: 2;
+  background-color: white;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 10px;
+  margin-bottom: 5%;
+}
+
+.logo-web {
+  height: 60px;
+}
+
+.seccion-formulario {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0 50px;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid black;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+legend {
+  color: black;
+  font-weight: bold;
+}
+
+.campo-texto {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+.grupo-checks {
+  display: flex;
+  gap: 15px;
+}
+
+.barra-busqueda {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.barra-busqueda .input {
+  height: 35px;
+  padding-left: 35px;
+  border-radius: 8px;
+  border: 1px solid black;
+  background-color: white;
+  color: black;
+  outline: none;
+}
+
+.formulario {
+  width: 60%;
+}
+
+input {
+  background-color: white;
+  color: black;
+}
+
+.input::placeholder {
+  background-color: white;
+  color: black;
+}
+
+label {
+  color: black;
+}
+
+textarea {
+  background-color: white;
+  color: black;
+}
+
+.pregunta-check {
+  color: black;
+}
+
+.btn-formulario {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+
+.boton-interactivo {
+  border-style: none;
+  background-color: black;
+  color: white;
+  width: 70%;
+  height: 3vh;
+  border-radius: 70px;
+  font-weight: bold;
+}
+
+.boton-interactivo:hover {
+  border-style: none;
+  background-color: black;
+  color: white;
+  width: 70%;
+  height: 3vh;
+  border-radius: 70px;
+  scale: 102%;
+  transition: 0.2s;
+}
+
+a {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  text-decoration: none;
+}
+
+#contenedor-datos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: black;
+  width: 100%;
+}
+
+#contenedor-datos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40%;
+  border: 2px solid black;
+  border-radius: 60px;
+  padding: 10px;
+  margin: 40px auto;
+}
+
+.boton-borrar-interactivo {
+  border-style: none;
+  background-color: red;
+  color: white;
+  width: 25%;
+  height: 3vh;
+  border-radius: 70px;
+  font-weight: bold;
+}
+
+.boton-borrar-interactivo:hover {
+  border-style: none;
+  background-color: red;
+  color: white;
+  width: 25%;
+  height: 3vh;
+  border-radius: 70px;
+  scale: 102%;
+  transition: 0.2s;
+}
+
+.imagenes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  margin: 50px;
+  margin-bottom: 8%;
+  margin-top: 8%;
+}
+
+.imagenes-grid img {
+  width: 100%;
+  height: 50vh;
+  margin: 0;
+  object-position: center top;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+
+.precio {
+  background-color: red;
+  color: white;
+  padding: 15px;
+  border-radius: 60px;
+  width: 20%;
+  text-align: center;
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  margin: 0;
+}
+
+.cada-imagen {
+  position: relative;
+  border-radius: 60px;
+  overflow: hidden;
+  height: 50vh;
+}
+
+.cada-imagen::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 30%;
+  background: linear-gradient(to bottom, transparent, white);
+  pointer-events: none;
+  border-bottom-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+.nombre-prenda {
+  color: black;
+  width: 100%;
+  text-align: center;
+  position: absolute;
+  z-index: 10;
+  top: 90%;
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 30px;
+}
+
+.resaltado-hero {
+  color: red;
+  font-style: italic;
+}
+
+.descubrir-novedades {
+  border-style: none;
+  border-radius: 60px;
+  padding: 15px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+}
+
+.descubrir-novedades:hover {
+  border-style: none;
+  border-radius: 60px;
+  padding: 15px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  scale: 105%;
+  transition: transform 0.6s;
+}
+
+.categorias-prendas {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 100%;
+  gap: 30px;
+}
+
+.categorias-prendas img {
+  width: 70%;
+  height: 40vh;
+  object-position: top center;
+  align-items: center;
+  object-fit: cover;
+  border-radius: 80px;
+  filter: brightness(60%);
+}
+
+.hombre {
+  display: flex;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.mujer {
+  display: flex;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.texto-hero {
+  position: absolute;
+  font-weight: bolder;
+  font-size: 180%;
+  z-index: 2;
+  color: white;
+}
+
+.h1-gracias {
+  text-align: center;
+  color: red;
+}
+
+#datos-contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.datosUsuario {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+}
+
+.resumen-datos {
+  text-align: start;
+}
+
+.grid-gyms {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 30px;
+  justify-content: center;
+  margin: 5%;
+  align-items: center;
+}
+
+.grid-gyms img {
+  width: 80%;
+  height: 20vh;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+}
+
+#datos-contenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding-top: 90px;
+  color: black;
+}
+
+@media screen and (max-width: 480px) {
+  .seccion-formulario {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+  }
+
+  .imagenes-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .precio {
+    background-color: red;
+    color: white;
+    padding: 15px;
+    border-radius: 60px;
+    width: 25%;
+    text-align: center;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    margin: 0;
+  }
+
+  .categorias-prendas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .grid-gyms {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .grid-gyms img {
+    height: 30vh;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .seccion-formulario {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+  }
+
+  .imagenes-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .precio {
+    background-color: red;
+    color: white;
+    padding: 15px;
+    border-radius: 60px;
+    width: 25%;
+    text-align: center;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    margin: 0;
+  }
+
+  .categorias-prendas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .grid-gyms {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .grid-gyms img {
+    height: 30vh;
+  }
+
+  .main2 {
+    text-align: center;
+    padding: 3%;
+  }
+}
